@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美赛备赛组 - 2024年度招新</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-logo">
+                <i class="fas fa-rocket"></i>
+                <span>美赛备赛组</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#company">公司简介</a></li>
+                <li><a href="#positions">招聘职位</a></li>
+                <li><a href="#benefits">员工福利</a></li>
+                <li><a href="#leaders">领导团队</a></li>
+                <li><a href="#apply" class="apply-btn">立即求职</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页横幅 -->
+    <section id="home" class="hero">
+        <!-- 轮播图片容器 -->
+        <div class="hero-slideshow">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1920&h=1080&fit=crop')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1920&h=1080&fit=crop')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1920&h=1080&fit=crop')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&h=1080&fit=crop')"></div>
+        </div>
+        
+        <!-- 图片遮罩 -->
+        <div class="hero-overlay"></div>
+        
+        <!-- 轮播控制按钮 -->
+        <button class="hero-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero-next"><i class="fas fa-chevron-right"></i></button>
+        
+        <!-- 轮播指示器 -->
+        <div class="hero-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+        
+        <!-- 文字内容 -->
+        <div class="hero-content">
+            <h1>加入美赛备赛组</h1>
+            <p>与我们一起开创未来，成就梦想</p>
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">全球员工</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">年行业经验</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">服务国家</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="applicant-count">0</span>
+                    <span class="stat-label">已报名人数</span>
+                </div>
+            </div>
+            <a href="#apply" class="cta-btn">开始求职之旅</a>
+        </div>
+    </section>
+
+    <!-- 公司简介 -->
+    <section id="company" class="company-section">
+        <div class="container">
+            <h2 class="section-title">关于我们</h2>
+            <div class="company-content">
+                <div class="company-info">
+                    <h3>美赛备赛组简介</h3>
+                    <p>美赛备赛组成立于2019年，是一支专注于数学建模竞赛的优秀团队。我们致力于培养学生的建模能力和创新思维，帮助队员在各类数学建模竞赛中取得优异成绩。</p>
+                    <p>团队总部位于中国广州，由来自不同专业的优秀学生组成，目前已有超过50名成员。我们的队员在美赛、国赛等各类竞赛中屡获佳绩，累计获得一等奖超过20项。</p>
+                    <div class="company-details">
+                        <div class="detail-item">
+                            <i class="fas fa-users"></i>
+                            <span>团队规模：50+人</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>总部地点：广州大学城</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-calendar"></i>
+                            <span>成立时间：2019年</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-trophy"></i>
+                            <span>团队类型：竞赛备赛团队</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="company-images">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&h=800&fit=crop" alt="办公环境">
+                    <img src="https://images.unsplash.com/photo-1605107480458-9f8b94a6b124?w=600&h=800&fit=crop" alt="团队会议">
+                </div>
+            </div>
+            
+            <!-- 公司业绩 -->
+            <div class="performance-section">
+                <h3>公司业绩</h3>
+                <div class="performance-cards">
+                    <div class="performance-card">
+                        <div class="performance-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>年营收增长</h4>
+                        <p>连续5年保持30%以上的营收增长率，2023年营收突破10亿元</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="performance-card">
+                        <div class="performance-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>客户满意度</h4>
+                        <p>客户满意度达98.5%，客户续约率超过95%</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 98%"></div>
+                        </div>
+                    </div>
+                    <div class="performance-card">
+                        <div class="performance-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="24" height="24" fill="white"><path d="M447.1 80h-48V40c0-8.836-7.164-16-16-16h-16c-8.838 0-16 7.162-16 16v40h-48V40c0-8.836-7.164-16-16-16h-16c-8.836 0-16 7.162-16 16v40h-48V40c0-8.836-7.164-16-16-16h-16c-8.836 0-16 7.162-16 16v40H64c-35.346 0-64 28.654-64 64v288c0 35.346 28.654 64 64 64h384c35.346 0 64-28.654 64-64V144C512 108.654 483.346 80 447.1 80zM464 432c0 17.645-14.355 32-32 32H64c-17.645 0-32-14.355-32-32V144c0-17.645 14.355-32 32-32h368c17.645 0 32 14.355 32 32V432zM256 288c-17.672 0-32-14.328-32-32s14.328-32 32-32s32 14.328 32 32S273.672 288 256 288zM256 368c-26.51 0-48-21.49-48-48s21.49-48 48-48s48 21.49 48 48S282.51 368 256 368z"/></svg>
+                        </div>
+                        <h4>技术专利</h4>
+                        <p>拥有超过200项技术专利，其中发明专利50余项</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="performance-card">
+                        <div class="performance-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h4>行业荣誉</h4>
+                        <p>多次荣获"中国科技创新企业50强"等行业奖项</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 招聘职位 -->
+    <section id="positions" class="positions-section">
+        <div class="container">
+            <h2 class="section-title">招聘职位</h2>
+            <div class="positions-grid">
+                <!-- 职位卡片 -->
+                <div class="position-card">
+                    <div class="position-header">
+                        <h3>高级软件工程师</h3>
+                        <span class="position-tag">技术研发</span>
+                    </div>
+                    <div class="position-info">
+                        <div class="info-row">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>薪资：25K-45K/月</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>地点：深圳/北京/上海</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-clock"></i>
+                            <span>经验：3-5年</span>
+                        </div>
+                    </div>
+                    <div class="position-requirements">
+                        <h4>任职要求</h4>
+                        <ul>
+                            <li>本科及以上学历，计算机相关专业</li>
+                            <li>3年以上Java/Python开发经验</li>
+                            <li>熟悉分布式系统架构</li>
+                            <li>良好的沟通能力和团队协作精神</li>
+                        </ul>
+                    </div>
+                    <button class="apply-position-btn" data-position="高级软件工程师">申请职位</button>
+                </div>
+
+                <div class="position-card">
+                    <div class="position-header">
+                        <h3>算法工程师</h3>
+                        <span class="position-tag">技术研发</span>
+                    </div>
+                    <div class="position-info">
+                        <div class="info-row">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>薪资：30K-50K/月</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>地点：深圳/杭州</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-clock"></i>
+                            <span>经验：2-4年</span>
+                        </div>
+                    </div>
+                    <div class="position-requirements">
+                        <h4>任职要求</h4>
+                        <ul>
+                            <li>硕士及以上学历，数学/计算机相关专业</li>
+                            <li>熟悉机器学习、深度学习算法</li>
+                            <li>熟练使用TensorFlow/PyTorch</li>
+                            <li>有NLP/CV项目经验者优先</li>
+                        </ul>
+                    </div>
+                    <button class="apply-position-btn" data-position="算法工程师">申请职位</button>
+                </div>
+
+                <div class="position-card">
+                    <div class="position-header">
+                        <h3>产品经理</h3>
+                        <span class="position-tag">产品运营</span>
+                    </div>
+                    <div class="position-info">
+                        <div class="info-row">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>薪资：20K-35K/月</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>地点：深圳/上海</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-clock"></i>
+                            <span>经验：2-3年</span>
+                        </div>
+                    </div>
+                    <div class="position-requirements">
+                        <h4>任职要求</h4>
+                        <ul>
+                            <li>本科及以上学历，计算机/设计相关专业</li>
+                            <li>2年以上互联网产品经验</li>
+                            <li>熟悉产品设计工具和数据分析</li>
+                            <li>具备良好的用户思维和逻辑分析能力</li>
+                        </ul>
+                    </div>
+                    <button class="apply-position-btn" data-position="产品经理">申请职位</button>
+                </div>
+
+                <div class="position-card">
+                    <div class="position-header">
+                        <h3>UI/UX设计师</h3>
+                        <span class="position-tag">设计创意</span>
+                    </div>
+                    <div class="position-info">
+                        <div class="info-row">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>薪资：18K-30K/月</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>地点：深圳/北京</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-clock"></i>
+                            <span>经验：2-4年</span>
+                        </div>
+                    </div>
+                    <div class="position-requirements">
+                        <h4>任职要求</h4>
+                        <ul>
+                            <li>本科及以上学历，设计相关专业</li>
+                            <li>熟练使用Figma/Sketch/Adobe全家桶</li>
+                            <li>有B端产品设计经验者优先</li>
+                            <li>具备良好的审美和用户体验意识</li>
+                        </ul>
+                    </div>
+                    <button class="apply-position-btn" data-position="UI/UX设计师">申请职位</button>
+                </div>
+
+                <div class="position-card">
+                    <div class="position-header">
+                        <h3>市场营销专员</h3>
+                        <span class="position-tag">市场销售</span>
+                    </div>
+                    <div class="position-info">
+                        <div class="info-row">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>薪资：15K-25K/月</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>地点：深圳/广州</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-clock"></i>
+                            <span>经验：1-3年</span>
+                        </div>
+                    </div>
+                    <div class="position-requirements">
+                        <h4>任职要求</h4>
+                        <ul>
+                            <li>本科及以上学历，市场营销相关专业</li>
+                            <li>熟悉数字营销和社交媒体运营</li>
+                            <li>具备良好的沟通能力和文案撰写能力</li>
+                            <li>有科技行业经验者优先</li>
+                        </ul>
+                    </div>
+                    <button class="apply-position-btn" data-position="市场营销专员">申请职位</button>
+                </div>
+
+                <div class="position-card">
+                    <div class="position-header">
+                        <h3>人力资源专员</h3>
+                        <span class="position-tag">行政人事</span>
+                    </div>
+                    <div class="position-info">
+                        <div class="info-row">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>薪资：12K-20K/月</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>地点：深圳</span>
+                        </div>
+                        <div class="info-row">
+                            <i class="fas fa-clock"></i>
+                            <span>经验：1-2年</span>
+                        </div>
+                    </div>
+                    <div class="position-requirements">
+                        <h4>任职要求</h4>
+                        <ul>
+                            <li>本科及以上学历，人力资源相关专业</li>
+                            <li>熟悉招聘流程和员工关系管理</li>
+                            <li>具备良好的沟通协调能力</li>
+                            <li>熟练使用HR系统和办公软件</li>
+                        </ul>
+                    </div>
+                    <button class="apply-position-btn" data-position="人力资源专员">申请职位</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 员工福利 -->
+    <section id="benefits" class="benefits-section">
+        <div class="container">
+            <h2 class="section-title">员工福利</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>优厚薪资</h3>
+                    <p>行业领先的薪资水平，年度绩效奖金，股权激励计划</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>健康保障</h3>
+                    <p>五险一金，补充商业保险，年度体检，健康咨询服务</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>带薪假期</h3>
+                    <p>15天起带薪年假，法定节假日，额外生日假，年度旅游</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>学习发展</h3>
+                    <p>年度培训预算，技术分享会，导师制度，海外交流机会</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>生活福利</h3>
+                    <p>免费午餐，下午茶，健身房补贴，住房补贴，班车服务</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>文化活动</h3>
+                    <p>团建活动，年会庆典，生日派对，运动俱乐部</p>
+                </div>
+            </div>
+            
+            <!-- 薪资结构 -->
+            <div class="salary-section">
+                <h3>薪资结构</h3>
+                <div class="salary-chart">
+                    <div class="salary-bar">
+                        <div class="salary-item" style="height: 55%" data-value="10K-20K">
+                            <span class="salary-value">10K-20K</span>
+                        </div>
+                        <span class="salary-label">初级岗位</span>
+                    </div>
+                    <div class="salary-bar">
+                        <div class="salary-item" style="height: 70%" data-value="20K-35K">
+                            <span class="salary-value">20K-35K</span>
+                        </div>
+                        <span class="salary-label">中级岗位</span>
+                    </div>
+                    <div class="salary-bar">
+                        <div class="salary-item" style="height: 85%" data-value="35K-50K">
+                            <span class="salary-value">35K-50K</span>
+                        </div>
+                        <span class="salary-label">高级岗位</span>
+                    </div>
+                    <div class="salary-bar">
+                        <div class="salary-item" style="height: 100%" data-value="50K+">
+                            <span class="salary-value">50K+</span>
+                        </div>
+                        <span class="salary-label">管理岗位</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 领导团队 -->
+    <section id="leaders" class="leaders-section">
+        <div class="container">
+            <h2 class="section-title">核心成员</h2>
+            <div class="leaders-grid">
+                <div class="leader-card">
+                    <img src="https://s41.ax1x.com/2026/07/23/pmg6CQI.jpg" alt="周梓润">
+                    <h3>周梓润</h3>
+                    <p class="leader-title">团队负责人</p>
+                    <p class="leader-description">数学与应用数学专业，连续三年参加美赛并获得一等奖，擅长建模思路和论文写作。</p>
+                    <div class="leader-social">
+                        <i class="fab fa-linkedin"></i>
+                        <i class="fab fa-twitter"></i>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <img src="https://s41.ax1x.com/2026/07/23/pmg6Pyt.jpg" alt="叶雨竹">
+                    <h3>叶雨竹</h3>
+                    <p class="leader-title">编程负责人</p>
+                    <p class="leader-description">计算机科学与技术专业，精通Python、MATLAB等编程语言，负责算法实现和代码优化。</p>
+                    <div class="leader-social">
+                        <i class="fab fa-linkedin"></i>
+                        <i class="fab fa-twitter"></i>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <img src="https://s41.ax1x.com/2026/07/23/pmg69SA.jpg" alt="周晨宇">
+                    <h3>周晨宇</h3>
+                    <p class="leader-title">数据分析负责人</p>
+                    <p class="leader-description">统计学专业，擅长数据分析和可视化，负责数据处理和结果展示。</p>
+                    <div class="leader-social">
+                        <i class="fab fa-linkedin"></i>
+                        <i class="fab fa-twitter"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 求职表单 -->
+    <section id="apply" class="apply-section">
+        <div class="container">
+            <h2 class="section-title">在线求职</h2>
+            <div class="apply-content">
+                <div class="apply-info">
+                    <h3>申请流程</h3>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-number">1</div>
+                            <p>填写申请表</p>
+                        </div>
+                        <div class="process-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">2</div>
+                            <p>简历筛选</p>
+                        </div>
+                        <div class="process-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">3</div>
+                            <p>面试评估</p>
+                        </div>
+                        <div class="process-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">4</div>
+                            <p>录用通知</p>
+                        </div>
+                    </div>
+                    <div class="apply-stats">
+                        <div class="apply-stat">
+                            <i class="fas fa-check-circle"></i>
+                            <span>平均3个工作日内回复</span>
+                        </div>
+                        <div class="apply-stat">
+                            <i class="fas fa-users"></i>
+                            <span>面试通过率：45%</span>
+                        </div>
+                        <div class="apply-stat">
+                            <i class="fas fa-heart"></i>
+                            <span>员工满意度：96%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <form id="apply-form" class="apply-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">姓名 *</label>
+                            <input type="text" id="name" name="name" required placeholder="请输入您的姓名">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">手机号 *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="请输入您的手机号">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">邮箱 *</label>
+                            <input type="email" id="email" name="email" required placeholder="请输入您的邮箱">
+                        </div>
+                        <div class="form-group">
+                            <label for="position">应聘职位 *</label>
+                            <select id="position" name="position" required>
+                                <option value="">请选择应聘职位</option>
+                                <option value="高级软件工程师">高级软件工程师</option>
+                                <option value="算法工程师">算法工程师</option>
+                                <option value="产品经理">产品经理</option>
+                                <option value="UI/UX设计师">UI/UX设计师</option>
+                                <option value="市场营销专员">市场营销专员</option>
+                                <option value="人力资源专员">人力资源专员</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="education">最高学历 *</label>
+                            <select id="education" name="education" required>
+                                <option value="">请选择学历</option>
+                                <option value="本科">本科</option>
+                                <option value="硕士">硕士</option>
+                                <option value="博士">博士</option>
+                                <option value="大专">大专</option>
+                                <option value="其他">其他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="experience">工作经验 *</label>
+                            <select id="experience" name="experience" required>
+                                <option value="">请选择工作经验</option>
+                                <option value="应届生">应届生</option>
+                                <option value="1-2年">1-2年</option>
+                                <option value="3-5年">3-5年</option>
+                                <option value="5-10年">5-10年</option>
+                                <option value="10年以上">10年以上</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="resume">简历上传</label>
+                        <div class="file-upload">
+                            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+                            <i class="fas fa-upload"></i>
+                            <span>点击上传简历（PDF/Word）</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">个人简介</label>
+                        <textarea id="message" name="message" rows="4" placeholder="请简要介绍您的专业技能和职业规划..."></textarea>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <label for="agree">我已阅读并同意《隐私政策》和《招聘条款》</label>
+                    </div>
+                    <button type="submit" class="submit-btn">提交申请</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>美赛备赛组</span>
+                    </div>
+                    <p>致力于培养优秀的建模人才，帮助团队在数学建模竞赛中取得优异成绩。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#company">公司简介</a></li>
+                        <li><a href="#positions">招聘职位</a></li>
+                        <li><a href="#benefits">员工福利</a></li>
+                        <li><a href="#leaders">领导团队</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我们</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 深圳市南山区科技园</li>
+                        <li><i class="fas fa-phone"></i> 400-888-8888</li>
+                        <li><i class="fas fa-envelope"></i> hr@chuangxin.com</li>
+                        <li><i class="fas fa-clock"></i> 周一至周五 9:00-18:00</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>关注我们</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 美赛备赛组 版权所有 | 粤ICP备12345678号</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 成功弹窗 -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>申请成功！</h3>
+            <p>感谢您的申请，我们的HR团队将在3个工作日内与您联系。</p>
+            <button class="modal-close">确定</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
